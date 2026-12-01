@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Warung Teh Fitri - makanan rumahan, nasi kuning, nasi TO, soto ayam, mie rebus, dan aneka minuman di Tasikmalaya.">
+<meta name="theme-color" content="#f5a623">
+<title>Warung Teh Fitri | Makanan Enak, Harga Bersahabat</title>
+<style>
+:root{--orange:#f5a623;--red:#c62828;--green:#286b3b;--cream:#fff8e9;--ink:#2d241b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fffdf8}
+a{color:inherit}.topbar{background:var(--green);color:#fff;text-align:center;padding:9px 16px;font-size:13px}
+header{position:sticky;top:0;z-index:5;background:#fffdf8ee;backdrop-filter:blur(8px);border-bottom:1px solid #eee}
+.nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:900;font-size:21px;color:var(--red);letter-spacing:.3px}.brand span{color:var(--green)}
+nav{display:flex;gap:20px;align-items:center}nav a{text-decoration:none;font-weight:700;font-size:14px}
+.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;border:0;border-radius:999px;padding:13px 19px;font-weight:800;cursor:pointer}
+.btn.orange{background:var(--red)}.hero{background:linear-gradient(110deg,#fff0c9 0%,#ffe1a0 52%,#f6a623 100%);overflow:hidden}
+.hero-inner{max-width:1120px;margin:auto;padding:62px 20px;display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center}
+.kicker{color:var(--green);font-weight:900;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.02;margin:12px 0;color:#7b241c;letter-spacing:-2px}
+.hero p{font-size:18px;line-height:1.6;max-width:520px}
+.hero-photo{width:100%;height:360px;object-fit:cover;border-radius:28px;box-shadow:0 18px 40px #7b451b30;border:7px solid #fff9}
+section{max-width:1120px;margin:auto;padding:58px 20px}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:32px;margin:8px 0}.section-head p{color:#766b5e;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;border:1px solid #f0e6d6;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #5a3b1510}
+.card img{width:100%;height:190px;object-fit:cover;background:#f4ead8}.card-body{padding:16px}.card h3{margin:0 0 7px;font-size:19px}.card p{color:#776d61;line-height:1.45;font-size:14px;min-height:40px;margin:0 0 12px}
+.price{font-weight:900;color:var(--red);margin-bottom:12px}.order-small{border:0;background:#eaf4eb;color:var(--green);font-weight:800;border-radius:9px;padding:10px 12px;cursor:pointer}
+.note{background:#fff4d9;border-left:4px solid var(--orange);padding:14px 16px;border-radius:8px;font-size:14px;line-height:1.5;margin-top:22px}
+.order-area{background:var(--cream);max-width:none}.order-wrap{max-width:900px;margin:auto;padding:0 20px}.formbox{background:white;padding:24px;border-radius:20px;box-shadow:0 8px 28px #5a3b1510}
+label{display:block;font-weight:800;font-size:14px;margin:14px 0 7px}input,textarea,select{width:100%;padding:13px;border:1px solid #ddd2c1;border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:90px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.mapbox{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.mapframe{width:100%;height:290px;border:0;border-radius:18px}.contact{background:#286b3b;color:white;border-radius:18px;padding:25px}.contact p{line-height:1.6;color:#e6f1e7}.contact a{color:white}
+footer{background:#241d16;color:#eee;text-align:center;padding:28px 20px;font-size:13px;line-height:1.7}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:9;background:#1da851;color:white;text-decoration:none;padding:14px 18px;border-radius:999px;font-weight:900;box-shadow:0 7px 20px #0003}
+@media(max-width:760px){.nav{flex-wrap:wrap}.nav nav{order:3;width:100%;justify-content:space-between;gap:10px}.nav nav a{font-size:12px}.hero-inner{grid-template-columns:1fr;padding:42px 20px}.hero-photo{height:250px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.card img{height:140px}.card-body{padding:12px}.card h3{font-size:16px}.card p{font-size:12px;min-height:52px}.mapbox,.formgrid{grid-template-columns:1fr}section{padding:42px 16px}.section-head h2{font-size:27px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.card img{height:190px}.nav nav{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="topbar">Makanan rumahan • Tasikmalaya • Pesan mudah lewat WhatsApp</div>
+<header><div class="nav">
+  <div class="brand">WARUNG <span>TEH FITRI</span></div>
+  <nav><a href="#menu">Menu</a><a href="#pesan">Cara Pesan</a><a href="#lokasi">Lokasi</a></nav>
+  <a class="btn" href="#pesan">Pesan Sekarang</a>
+</div></header>
+<main>
+<section class="hero" style="max-width:none;padding:0">
+ <div class="hero-inner">
+  <div><div class="kicker">Selamat datang di Warung Teh Fitri</div>
+   <h1>Enak di Lidah,<br>Hangat di Hati!</h1>
+   <p>Nikmati pilihan makanan rumahan dan minuman hangat maupun dingin. Pilih menu favorit, lalu pesan praktis melalui WhatsApp.</p>
+   <a class="btn orange" href="#menu">Lihat Menu</a> <a class="btn" href="#pesan">Pesan Online</a>
+  </div>
+  <img class="hero-photo" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85" alt="Hidangan makanan tersaji di meja">
+ </div>
+</section>
+<section id="menu">
+ <div class="section-head"><div class="kicker">Pilihan favorit</div><h2>Menu Warung Teh Fitri</h2><p>Harga akan ditambahkan setelah daftar harga dari Warung Teh Fitri tersedia.</p></div>
+ <div class="grid">
+  <article class="card"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80" alt="Nasi kuning"><div class="card-body"><h3>Nasi Kuning</h3><p>Nasi kuning gurih untuk sarapan atau makan kapan saja.</p><div class="price">Harga menyusul</div><button class="order-small" onclick="choose('Nasi Kuning')">Pesan menu ini</button></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80" alt="Nasi tutug oncom"><div class="card-body"><h3>Nasi TO</h3><p>Nasi tutug oncom dengan cita rasa khas Sunda.</p><div class="price">Harga menyusul</div><button class="order-small" onclick="choose('Nasi TO')">Pesan menu ini</button></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Soto ayam"><div class="card-body"><h3>Soto Ayam</h3><p>Sajian berkuah hangat yang nikmat disantap.</p><div class="price">Harga menyusul</div><button class="order-small" onclick="choose('Soto Ayam')">Pesan menu ini</button></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80" alt="Mie rebus"><div class="card-body"><h3>Mie Rebus</h3><p>Menu hangat dan mengenyangkan untuk menemani harimu.</p><div class="price">Harga menyusul</div><button class="order-small" onclick="choose('Mie Rebus')">Pesan menu ini</button></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80" alt="Minuman hangat"><div class="card-body"><h3>Minuman Hangat</h3><p>Pilihan minuman hangat untuk suasana lebih nyaman.</p><div class="price">Harga menyusul</div><button class="order-small" onclick="choose('Minuman Hangat')">Pesan menu ini</button></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80" alt="Minuman dingin" onerror="this.style.display='none'"><div class="card-body"><h3>Minuman Dingin</h3><p>Minuman segar untuk melepas dahaga.</p><div class="price">Harga menyusul</div><button class="order-small" onclick="choose('Minuman Dingin')">Pesan menu ini</button></div></article>
+ </div>
+ <div class="note"><strong>Catatan:</strong> Foto pada katalog saat ini merupakan ilustrasi. Harga dan foto produk asli dapat diganti kapan saja. Silakan konfirmasi ketersediaan dan harga melalui WhatsApp sebelum pembayaran.</div>
+</section>
+<div class="order-area" id="pesan"><section class="order-wrap">
+ <div class="section-head"><div class="kicker">Praktis dan mudah</div><h2>Formulir Pemesanan</h2><p>Isi pesanan, lalu kirim detailnya ke WhatsApp Warung Teh Fitri.</p></div>
+ <div class="formbox">
+  <form id="orderForm">
+   <div class="formgrid"><div><label for="nama">Nama pemesan</label><input id="nama" required placeholder="Nama Anda"></div><div><label for="telepon">Nomor HP</label><input id="telepon" placeholder="Nomor yang bisa dihubungi"></div></div>
+   <label for="menuPilihan">Pilih menu</label><select id="menuPilihan" required><option value="">-- Pilih menu --</option><option>Nasi Kuning</option><option>Nasi TO</option><option>Soto Ayam</option><option>Mie Rebus</option><option>Minuman Hangat</option><option>Minuman Dingin</option></select>
+   <div class="formgrid"><div><label for="jumlah">Jumlah / porsi</label><input id="jumlah" type="number" min="1" value="1" required></div><div><label for="metode">Pengambilan</label><select id="metode"><option>Ambil di warung</option><option>Pengantaran (konfirmasi ongkir)</option></select></div></div>
+   <label for="alamatPemesan">Alamat (isi jika diantar)</label><textarea id="alamatPemesan" placeholder="Alamat lengkap pengantaran"></textarea>
+   <label for="catatan">Catatan pesanan</label><textarea id="catatan" placeholder="Contoh: sambal dipisah, tidak pedas, dll."></textarea>
+   <button class="btn" style="width:100%;margin-top:16px;font-size:16px" type="submit">Kirim Pesanan via WhatsApp</button>
+  </form>
+ </div>
+</section></div>
+<section id="lokasi">
+ <div class="section-head"><div class="kicker">Temukan kami</div><h2>Lokasi Warung Teh Fitri</h2><p>Silakan mampir atau hubungi kami untuk informasi pesanan.</p></div>
+ <div class="mapbox">
+  <iframe class="mapframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Jalan%20Lingkar%20Utara%20(JB)%20Plang%20Sukamanah%20Cipedes%20Tasikmalaya%20Jawa%20Barat&output=embed" title="Peta lokasi Warung Teh Fitri"></iframe>
+  <div class="contact"><h3>Warung Teh Fitri</h3><p><strong>Alamat:</strong><br>Jalan Lingkar Utara (JB), Plang Sukamanah, Cipedes, Tasikmalaya, Jawa Barat.</p><p><strong>WhatsApp:</strong><br>0895-3362-81033</p><a class="btn orange" href="https://wa.me/62895336281033?text=Halo%20Warung%20Teh%20Fitri%2C%20saya%20ingin%20bertanya%20tentang%20menu." target="_blank" rel="noopener">Chat WhatsApp</a><p style="font-size:12px;margin-bottom:0">Jam operasional dan ketersediaan menu dapat ditanyakan melalui WhatsApp.</p></div>
+ </div>
+</section>
+</main>
+<footer><strong>WARUNG TEH FITRI</strong><br>Makanan rumahan, rasa yang bikin rindu.<br>Jalan Lingkar Utara (JB), Plang Sukamanah, Cipedes, Tasikmalaya, Jawa Barat.<br>© <span id="year"></span> Warung Teh Fitri</footer>
+<a class="float-wa" href="https://wa.me/62895336281033?text=Halo%20Warung%20Teh%20Fitri%2C%20saya%20ingin%20memesan." target="_blank" rel="noopener">☏ WhatsApp</a>
+<script>
+const WA_NUMBER='62895336281033';
+function choose(item){document.getElementById('menuPilihan').value=item;document.getElementById('pesan').scrollIntoView({behavior:'smooth'});}
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const nama=document.getElementById('nama').value.trim();
+ const telp=document.getElementById('telepon').value.trim();
+ const menu=document.getElementById('menuPilihan').value;
+ const jumlah=document.getElementById('jumlah').value;
+ const metode=document.getElementById('metode').value;
+ const alamat=document.getElementById('alamatPemesan').value.trim();
+ const catatan=document.getElementById('catatan').value.trim();
+ let msg=`Halo Warung Teh Fitri, saya ingin memesan.%0A%0ANama: ${encodeURIComponent(nama)}%0ANomor HP: ${encodeURIComponent(telp)}%0AMenu: ${encodeURIComponent(menu)}%0AJumlah: ${encodeURIComponent(jumlah)}%0APengambilan: ${encodeURIComponent(metode)}%0AAlamat: ${encodeURIComponent(alamat||'-')}%0ACatatan: ${encodeURIComponent(catatan||'-')}%0A%0AMohon konfirmasi harga dan ketersediaannya. Terima kasih.`;
+ window.open(`https://wa.me/${WA_NUMBER}?text=${msg}`,'_blank','noopener');
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
